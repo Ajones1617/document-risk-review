@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 16
+
+Between Pellworth Interiors LLC (the Client) and Oakhaven Software Inc. (the Vendor).
+
+1. Services
+The Vendor provides monthly services as described in each order.
+
+2. Liability
+The Vendor's total liability is limited to $50,000.
+
+3. Term
+This agreement lasts twelve months from the start date. Any extension needs a new agreement signed by both parties.
+
+4. Payment
+The Client pays each invoice within forty-five (45) days of receiving it.
+
+5. Security
+If data is exposed, the Vendor must report it within 5 days.
+
+6. Notices
+Notices under this agreement are sent by email and by post.

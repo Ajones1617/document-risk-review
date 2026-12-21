@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 10
+
+Between Quillmont Printing LLC (the Client) and Corvale Supply Inc. (the Vendor).
+
+1. Payment
+The Client pays each invoice within ten (10) days of receiving it.
+
+2. Notices
+Notices under this agreement are sent by email and by post.
+
+3. Liability
+Neither party owes the other more than the fees paid in the last twelve months.
+
+4. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+5. Security
+The Vendor tells the Client about any data breach within 48 hours.
+
+6. Services
+The Vendor provides on-request services as described in each order.

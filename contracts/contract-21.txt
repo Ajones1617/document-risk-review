@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 21
+
+Between Fernbrook Software LLC (the Client) and Brindlewick Dental Group Inc. (the Vendor).
+
+1. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+2. Payment
+The Client pays each invoice within sixty (60) days of receiving it.
+
+3. Services
+The Vendor provides weekly services as described in each order.
+
+4. Security
+The Vendor takes reasonable care to protect the Client's data.
+
+5. Ending the agreement
+Either party may end this agreement by giving 90 days' written notice.
+
+6. Notices
+Notices under this agreement are sent by email and by post.

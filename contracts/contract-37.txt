@@ -1,0 +1,27 @@
+SERVICE AGREEMENT 37
+
+Between Pellworth Printing LLC (the Client) and Fernbrook Dental Group Inc. (the Vendor).
+
+1. Liability
+The Vendor's total liability is limited to $50,000.
+
+2. Term
+This agreement lasts twelve months from the start date. The start date is the date of the last signature.
+
+3. Security
+The Vendor tells the Client about any data breach within 72 hours.
+
+4. Ending the agreement
+Either party may end this agreement by giving sixty (60) days' written notice.
+
+5. Services
+The Vendor provides weekly services as described in each order.
+
+6. Notices
+Notices under this agreement are sent by email and by post.
+
+7. Payment
+Invoices are due thirty (30) days after they are sent.
+
+AMENDMENT 1
+Section 7 is changed. The Client now has 15 days to pay each invoice.

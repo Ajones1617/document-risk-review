@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 29
+
+Between Fernbrook Software LLC (the Client) and Corvale Software Inc. (the Vendor).
+
+1. Ending the agreement
+To end this agreement, a party must write to the other at least 30 days ahead.
+
+2. Payment
+Invoices are due thirty (30) days after they are sent.
+
+3. Liability
+Neither party owes the other more than the fees paid in the last twelve months.
+
+4. Security
+The Vendor tells the Client about any data breach within 24 hours.
+
+5. Notices
+Notices under this agreement are sent by email and by post.
+
+6. Services
+The Vendor provides monthly services as described in each order.
+
+7. Term
+This agreement lasts twelve months from the start date. The start date is the date of the last signature.

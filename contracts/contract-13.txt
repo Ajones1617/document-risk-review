@@ -1,0 +1,27 @@
+SERVICE AGREEMENT 13
+
+Between Dunmarrow Supply LLC (the Client) and Oakhaven Interiors Inc. (the Vendor).
+
+1. Ending the agreement
+To end this agreement, a party must write to the other at least sixty days ahead.
+
+2. Notices
+Notices under this agreement are sent by email and by post.
+
+3. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+4. Security
+If data is exposed, the Vendor must report it within 3 days.
+
+5. Services
+The Vendor provides on-request services as described in each order.
+
+6. Liability
+The Vendor's total liability is limited to $50,000.
+
+7. Payment
+Invoices are due sixty days after they are sent.
+
+AMENDMENT 1
+Section 7 is changed. The Client now has 30 days to pay each invoice.

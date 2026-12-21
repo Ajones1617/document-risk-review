@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 38
+
+Between Dunmarrow Supply LLC (the Client) and Fernbrook Printing Inc. (the Vendor).
+
+1. Security
+If data is exposed, the Vendor must report it within 5 days.
+
+2. Liability
+Neither party owes the other more than the fees paid in the last twelve months.
+
+3. Payment
+Invoices are due 10 days after they are sent.
+
+4. Term
+This agreement lasts twelve months from the start date. The start date is the date of the last signature.
+
+5. Notices
+Notices under this agreement are sent by email and by post.
+
+6. Services
+The Vendor provides monthly services as described in each order.

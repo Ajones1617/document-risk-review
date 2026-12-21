@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 05
+
+Between Fernbrook Catering LLC (the Client) and Corvale Catering Inc. (the Vendor).
+
+1. Liability
+The Client is responsible for all losses, without any limit.
+
+2. Ending the agreement
+To end this agreement, a party must write to the other at least ninety days ahead.
+
+3. Term
+This agreement lasts twelve months from the start date. Any extension needs a new agreement signed by both parties.
+
+4. Services
+The Vendor provides weekly services as described in each order.
+
+5. Notices
+Notices under this agreement are sent by email and by post.
+
+6. Payment
+The Client pays each invoice within forty-five days of receiving it.
+
+7. Security
+If data is exposed, the Vendor must report it within 3 days.

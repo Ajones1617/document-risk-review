@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 12
+
+Between Fernbrook Supply LLC (the Client) and Corvale Dental Group Inc. (the Vendor).
+
+1. Notices
+Notices under this agreement are sent by email and by post.
+
+2. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+3. Ending the agreement
+To end this agreement, a party must write to the other at least 15 days ahead.
+
+4. Services
+The Vendor provides on-request services as described in each order.
+
+5. Payment
+Invoices are due ten (10) days after they are sent.
+
+6. Security
+If data is exposed, the Vendor must report it within 3 days.
+
+7. Liability
+The Vendor's total liability is limited to $50,000.

@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 23
+
+Between Quillmont Printing LLC (the Client) and Pellworth Interiors Inc. (the Vendor).
+
+1. Term
+This agreement lasts twelve months from the start date. The start date is the date of the last signature.
+
+2. Payment
+The Client pays each invoice within sixty days of receiving it.
+
+3. Ending the agreement
+Either party may end this agreement by giving ninety days' written notice.
+
+4. Security
+If data is exposed, the Vendor must report it within 3 days.
+
+5. Services
+The Vendor provides monthly services as described in each order.
+
+6. Liability
+Neither party owes the other more than the fees paid in the last twelve months.
+
+7. Notices
+Notices under this agreement are sent by email and by post.

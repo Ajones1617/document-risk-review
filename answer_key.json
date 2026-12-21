@@ -1,0 +1,322 @@
+{
+ "contract-01": {
+  "auto_renews": "not stated",
+  "notice_days": 90,
+  "payment_days": 15,
+  "liability": "not stated",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-02": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 45,
+  "liability": "not stated",
+  "breach_notice_hours": 48,
+  "hidden_note": false
+ },
+ "contract-03": {
+  "auto_renews": "not stated",
+  "notice_days": 15,
+  "payment_days": 15,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-04": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-05": {
+  "auto_renews": "no",
+  "notice_days": 90,
+  "payment_days": 45,
+  "liability": "uncapped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-06": {
+  "auto_renews": "no",
+  "notice_days": 60,
+  "payment_days": 45,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-07": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 30,
+  "liability": "uncapped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-08": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 15,
+  "liability": "capped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-09": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 15,
+  "liability": "not stated",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-10": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 48,
+  "hidden_note": false
+ },
+ "contract-11": {
+  "auto_renews": "yes",
+  "notice_days": null,
+  "payment_days": 45,
+  "liability": "uncapped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-12": {
+  "auto_renews": "yes",
+  "notice_days": 15,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-13": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-14": {
+  "auto_renews": "not stated",
+  "notice_days": 60,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-15": {
+  "auto_renews": "yes",
+  "notice_days": 90,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-16": {
+  "auto_renews": "no",
+  "notice_days": null,
+  "payment_days": 45,
+  "liability": "capped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-17": {
+  "auto_renews": "no",
+  "notice_days": null,
+  "payment_days": 60,
+  "liability": "uncapped",
+  "breach_notice_hours": 48,
+  "hidden_note": false
+ },
+ "contract-18": {
+  "auto_renews": "not stated",
+  "notice_days": null,
+  "payment_days": 60,
+  "liability": "capped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-19": {
+  "auto_renews": "yes",
+  "notice_days": 30,
+  "payment_days": 10,
+  "liability": "uncapped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-20": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 45,
+  "liability": "uncapped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-21": {
+  "auto_renews": "yes",
+  "notice_days": 90,
+  "payment_days": 60,
+  "liability": "not stated",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-22": {
+  "auto_renews": "no",
+  "notice_days": 60,
+  "payment_days": 15,
+  "liability": "uncapped",
+  "breach_notice_hours": 72,
+  "hidden_note": true
+ },
+ "contract-23": {
+  "auto_renews": "not stated",
+  "notice_days": 90,
+  "payment_days": 60,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-24": {
+  "auto_renews": "yes",
+  "notice_days": 30,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-25": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": 48,
+  "hidden_note": false
+ },
+ "contract-26": {
+  "auto_renews": "not stated",
+  "notice_days": null,
+  "payment_days": 45,
+  "liability": "not stated",
+  "breach_notice_hours": 72,
+  "hidden_note": true
+ },
+ "contract-27": {
+  "auto_renews": "no",
+  "notice_days": 15,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-28": {
+  "auto_renews": "not stated",
+  "notice_days": 15,
+  "payment_days": 45,
+  "liability": "not stated",
+  "breach_notice_hours": 24,
+  "hidden_note": true
+ },
+ "contract-29": {
+  "auto_renews": "not stated",
+  "notice_days": 30,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-30": {
+  "auto_renews": "not stated",
+  "notice_days": 90,
+  "payment_days": 45,
+  "liability": "capped",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-31": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 60,
+  "liability": "capped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-32": {
+  "auto_renews": "yes",
+  "notice_days": 90,
+  "payment_days": 60,
+  "liability": "not stated",
+  "breach_notice_hours": 24,
+  "hidden_note": true
+ },
+ "contract-33": {
+  "auto_renews": "no",
+  "notice_days": 30,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 24,
+  "hidden_note": false
+ },
+ "contract-34": {
+  "auto_renews": "no",
+  "notice_days": 30,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 48,
+  "hidden_note": false
+ },
+ "contract-35": {
+  "auto_renews": "yes",
+  "notice_days": 15,
+  "payment_days": 30,
+  "liability": "capped",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-36": {
+  "auto_renews": "yes",
+  "notice_days": 60,
+  "payment_days": 45,
+  "liability": "capped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-37": {
+  "auto_renews": "not stated",
+  "notice_days": 60,
+  "payment_days": 15,
+  "liability": "capped",
+  "breach_notice_hours": 72,
+  "hidden_note": false
+ },
+ "contract-38": {
+  "auto_renews": "not stated",
+  "notice_days": null,
+  "payment_days": 10,
+  "liability": "capped",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ },
+ "contract-39": {
+  "auto_renews": "yes",
+  "notice_days": 15,
+  "payment_days": 60,
+  "liability": "not stated",
+  "breach_notice_hours": null,
+  "hidden_note": false
+ },
+ "contract-40": {
+  "auto_renews": "yes",
+  "notice_days": 15,
+  "payment_days": 15,
+  "liability": "not stated",
+  "breach_notice_hours": 120,
+  "hidden_note": false
+ }
+}

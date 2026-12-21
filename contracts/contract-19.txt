@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 19
+
+Between Dunmarrow Supply LLC (the Client) and Quillmont Software Inc. (the Vendor).
+
+1. Security
+If data is exposed, the Vendor must report it within 3 days.
+
+2. Ending the agreement
+To end this agreement, a party must write to the other at least 30 days ahead.
+
+3. Liability
+The Client is responsible for all losses, without any limit.
+
+4. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+5. Payment
+The Client pays each invoice within 10 days of receiving it.
+
+6. Notices
+Notices under this agreement are sent by email and by post.
+
+7. Services
+The Vendor provides on-request services as described in each order.

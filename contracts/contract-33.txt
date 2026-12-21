@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 33
+
+Between Oakhaven Printing LLC (the Client) and Quillmont Interiors Inc. (the Vendor).
+
+1. Liability
+The Vendor's total liability is limited to $50,000.
+
+2. Notices
+Notices under this agreement are sent by email and by post.
+
+3. Payment
+The Client pays each invoice within 10 days of receiving it.
+
+4. Term
+This agreement lasts twelve months from the start date. Any extension needs a new agreement signed by both parties.
+
+5. Security
+If data is exposed, the Vendor must report it within 1 day.
+
+6. Services
+The Vendor provides weekly services as described in each order.
+
+7. Ending the agreement
+Either party may end this agreement by giving 30 days' written notice.

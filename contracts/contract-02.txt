@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 02
+
+Between Fernbrook Logistics LLC (the Client) and Brindlewick Dental Group Inc. (the Vendor).
+
+1. Payment
+Invoices are due forty-five (45) days after they are sent.
+
+2. Services
+The Vendor provides monthly services as described in each order.
+
+3. Notices
+Notices under this agreement are sent by email and by post.
+
+4. Security
+If data is exposed, the Vendor must report it within 2 days.
+
+5. Ending the agreement
+To end this agreement, a party must write to the other at least sixty days ahead.
+
+6. Term
+This agreement lasts twelve months from the start date. At the end of each term it continues for another year without further action.

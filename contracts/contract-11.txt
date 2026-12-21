@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 11
+
+Between Pellworth Supply LLC (the Client) and Corvale Catering Inc. (the Vendor).
+
+1. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+2. Services
+The Vendor provides monthly services as described in each order.
+
+3. Security
+If data is exposed, the Vendor must report it within 5 days.
+
+4. Notices
+Notices under this agreement are sent by email and by post.
+
+5. Payment
+The Client pays each invoice within 10 days of receiving it.
+
+6. Liability
+The Client is responsible for all losses, without any limit.
+
+AMENDMENT 1
+Section 5 is changed. The Client now has 45 days to pay each invoice.

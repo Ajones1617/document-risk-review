@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 08
+
+Between Pellworth Printing LLC (the Client) and Dunmarrow Logistics Inc. (the Vendor).
+
+1. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+2. Payment
+Invoices are due fifteen (15) days after they are sent.
+
+3. Services
+The Vendor provides on-request services as described in each order.
+
+4. Notices
+Notices under this agreement are sent by email and by post.
+
+5. Security
+If data is exposed, the Vendor must report it within 5 days.
+
+6. Liability
+The Vendor's total liability is limited to $50,000.

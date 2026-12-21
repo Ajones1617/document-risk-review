@@ -1,0 +1,21 @@
+SERVICE AGREEMENT 17
+
+Between Pellworth Dental Group LLC (the Client) and Oakhaven Dental Group Inc. (the Vendor).
+
+1. Payment
+Invoices are due 60 days after they are sent.
+
+2. Notices
+Notices under this agreement are sent by email and by post.
+
+3. Term
+This agreement lasts twelve months from the start date. It ends on that date and shall not renew automatically.
+
+4. Services
+The Vendor provides monthly services as described in each order.
+
+5. Security
+If data is exposed, the Vendor must report it within 2 days.
+
+6. Liability
+Nothing in this agreement limits the amount the Client may owe.

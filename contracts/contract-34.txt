@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 34
+
+Between Brindlewick Staffing LLC (the Client) and Tessaline Logistics Inc. (the Vendor).
+
+1. Ending the agreement
+Either party may end this agreement by giving thirty days' written notice.
+
+2. Term
+This agreement lasts twelve months from the start date. Any extension needs a new agreement signed by both parties.
+
+3. Notices
+Notices under this agreement are sent by email and by post.
+
+4. Liability
+The Vendor's total liability is limited to $50,000.
+
+5. Payment
+Invoices are due ten (10) days after they are sent.
+
+6. Services
+The Vendor provides monthly services as described in each order.
+
+7. Security
+If data is exposed, the Vendor must report it within 2 days.

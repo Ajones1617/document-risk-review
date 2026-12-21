@@ -1,0 +1,24 @@
+SERVICE AGREEMENT 07
+
+Between Oakhaven Interiors LLC (the Client) and Dunmarrow Logistics Inc. (the Vendor).
+
+1. Services
+The Vendor provides on-request services as described in each order.
+
+2. Term
+This agreement lasts twelve months from the start date. It renews for further one-year periods unless either party gives notice.
+
+3. Security
+The Vendor tells the Client about any data breach within 24 hours.
+
+4. Payment
+Invoices are due 15 days after they are sent.
+
+5. Notices
+Notices under this agreement are sent by email and by post.
+
+6. Liability
+Nothing in this agreement limits the amount the Client may owe.
+
+AMENDMENT 1
+Section 4 is changed. The Client now has 30 days to pay each invoice.
